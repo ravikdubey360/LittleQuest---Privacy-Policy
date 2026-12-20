@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — LittleQuest: Kids Learn &amp; Play | DND Tech Solution</title>
+  <meta name="description" content="Official Privacy Policy for LittleQuest: Kids Learn &amp; Play (com.dndtechsolution.littlequest) by DND Tech Solution. 100% offline, zero ads, no personal data collected, COPPA &amp; Google Play Families Policy compliant.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b1121;
+      --bg-glow: #132042;
+      --card: #131c33;
+      --card-soft: #1a2644;
+      --text: #eef2ff;
+      --muted: #a8b5d4;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+      --border: #263457;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f7fc;
+        --bg-glow: #e6effc;
+        --card: #ffffff;
+        --card-soft: #f0f5fc;
+        --text: #142038;
+        --muted: #4b5a78;
+        --accent: #0284c7;
+        --accent-2: #059669;
+        --border: #d7e1f0;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at top, var(--bg-glow), var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 28px 16px 56px;
+    }
+    main {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+    @media (min-width: 640px) {
+      main { padding: 44px 48px; }
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    .badge.safe {
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--accent-2);
+      border-color: rgba(52, 211, 153, 0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+      line-height: 1.2;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin: 0 0 24px;
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin: 0 0 28px;
+    }
+    .summary-card {
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .summary-card strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+      color: var(--accent-2);
+    }
+    .summary-card span {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 30px 0 10px;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    ul { padding-left: 22px; margin: 10px 0; }
+    li { margin-bottom: 6px; }
+    code {
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.88em;
+    }
+    a { color: var(--accent); }
+    .callout {
+      background: var(--card-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 18px 0;
+      font-size: 0.94rem;
+    }
+    footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badges">
+      <span class="badge safe">100% Offline-First</span>
+      <span class="badge safe">Zero Ads &amp; Zero Tracking</span>
+      <span class="badge">COPPA &amp; Google Play Families Compliant</span>
+    </div>
+
+    <h1>Privacy Policy for LittleQuest</h1>
+    <p class="meta">
+      <strong>App Name:</strong> LittleQuest: Kids Learn &amp; Play<br>
+      <strong>Developer:</strong> DND Tech Solution<br>
+      <strong>Package Name (Application ID):</strong> <code>com.dndtechsolution.littlequest</code><br>
+      <strong>Effective Date:</strong> December 20, 2026 &nbsp;|&nbsp; <strong>Last Updated:</strong> December 20, 2026
+    </p>
+
+    <div class="summary-grid" aria-label="Privacy Summary">
+      <div class="summary-card">
+        <strong>No Data Collected</strong>
+        <span>Zero personal info sent to any server or cloud.</span>
+      </div>
+      <div class="summary-card">
+        <strong>No Ads or Purchases</strong>
+        <span>No ad SDKs, no pop-ups, and no in-app purchases.</span>
+      </div>
+      <div class="summary-card">
+        <strong>No INTERNET Permission</strong>
+        <span>Works 100% offline with zero background calls.</span>
+      </div>
+      <div class="summary-card">
+        <strong>Parent Controlled</strong>
+        <span>All local data can be deleted anytime on-device.</span>
+      </div>
+    </div>
+
+    <p>
+      DND Tech Solution (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) is deeply
+      committed to protecting the privacy and safety of children and families. This Privacy Policy
+      explains how the <strong>LittleQuest: Kids Learn &amp; Play</strong> Android application
+      handles information. LittleQuest is built for children aged 3 to 8 and is designed to comply
+      with the Google Play Families Policy, the Children&rsquo;s Online Privacy Protection Act
+      (COPPA), and applicable global privacy laws (including GDPR-K principles).
+    </p>
+
+    <h2>1. No Personal Data Collection or User Accounts</h2>
+    <p>
+      LittleQuest does <strong>not</strong> require sign-up, registration, login, email addresses,
+      phone numbers, real names, or user accounts. We do <strong>not</strong> collect, transmit,
+      share, rent, sell, or store any personal information on external servers or cloud services.
+    </p>
+
+    <h2>2. Information Stored Strictly on Your Device</h2>
+    <p>
+      All app data is stored solely inside the app&rsquo;s private local storage on your Android
+      device using an on-device SQLite database (Room):
+    </p>
+    <ul>
+      <li>Explorer display name or nickname chosen by the parent or child</li>
+      <li>Selected character avatar, age band (3–4, 4–5, 5–6, or 6–8), and theme preference (Dark or Light mode)</li>
+      <li>Selected app display language and spoken voice language (32 supported languages)</li>
+      <li>Game progress, completed levels, stars, earned badges, and session break reminder settings</li>
+      <li>An optional resized profile photo saved in the app&rsquo;s private internal storage directory (<code>filesDir/avatars/</code>)</li>
+    </ul>
+    <p>
+      Automatic Android cloud backup is explicitly disabled (<code>android:allowBackup="false"</code>)
+      so family data remains solely on your device unless a parent manually chooses to export a
+      JSON backup file.
+    </p>
+
+    <h2>3. Zero Unnecessary or Sensitive Permissions</h2>
+    <p>LittleQuest declares no network or sensitive permissions in <code>AndroidManifest.xml</code>:</p>
+    <ul>
+      <li>No <code>INTERNET</code> permission (no background network calls, telemetry, or remote tracking)</li>
+      <li>No location, microphone, camera, contacts, SMS, or phone permissions</li>
+      <li>No broad storage permissions (such as <code>READ_EXTERNAL_STORAGE</code> or <code>READ_MEDIA_IMAGES</code>)</li>
+    </ul>
+    <p>
+      When a parent chooses to add a profile photo from the device gallery, LittleQuest uses the
+      zero-permission Android Photo Picker so the app can access only the single image explicitly
+      selected. Chosen photos never leave the device and can be removed at any time from the
+      Profile screen.
+    </p>
+
+    <h2>4. No Advertising, Analytics, or Third-Party SDKs</h2>
+    <p>
+      LittleQuest contains <strong>no</strong> third-party advertising SDKs, <strong>no</strong>
+      in-app purchases, <strong>no</strong> behavioral analytics, and <strong>no</strong> tracking
+      or crash-reporting SDKs that collect device identifiers (such as Android Advertising ID) or
+      personal data.
+    </p>
+
+    <h2>5. Text-to-Speech (Spoken Voice Guidance)</h2>
+    <p>
+      LittleQuest uses your device&rsquo;s built-in Android Text-to-Speech (TTS) engine to read
+      instructions, prompts, and encouragement aloud in the chosen language. Voice synthesis is
+      handled directly by the operating system&rsquo;s installed TTS engine.
+    </p>
+
+    <h2>6. Parent Zone, Controls &amp; Manual Backups</h2>
+    <p>
+      The Parent Zone is protected by a grown-ups-only parent gate. Inside the Parent Zone, parents
+      and guardians can:
+    </p>
+    <ul>
+      <li>Review world-by-world progress and practiced early-learning skills</li>
+      <li>Configure gentle session break reminders</li>
+      <li>Create, switch, or delete multiple local explorer profiles</li>
+      <li>Manually export, share, or import a local JSON backup file using Android&rsquo;s standard file picker</li>
+    </ul>
+    <div class="callout">
+      <strong>Manual Backup Note:</strong> Any JSON backup file you export is stored where you
+      choose via Android&rsquo;s file picker and remains strictly under your control.
+    </div>
+
+    <h2>7. Data Retention &amp; Deletion</h2>
+    <p>
+      Because no data is transmitted to or stored on remote servers, parents retain complete
+      control over all app data on-device. You may delete data at any time by:
+    </p>
+    <ul>
+      <li>Removing a custom profile photo directly on the Profile screen</li>
+      <li>Resetting progress or deleting explorer profiles inside the Parent Zone</li>
+      <li>Clearing app storage in Android Settings or uninstalling LittleQuest to permanently remove all locally stored data and photos</li>
+    </ul>
+
+    <h2>8. Children&rsquo;s Privacy</h2>
+    <p>
+      LittleQuest is crafted specifically for young learners aged 3 to 8 and their families. We do
+      not knowingly collect personally identifiable information from children under 13 or any other
+      user. If you have any privacy questions or concerns, please contact us using the details below.
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time if features change. Any updates will be
+      published on this page along with a revised &ldquo;Last Updated&rdquo; date.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      If you have questions, requests, or feedback regarding this Privacy Policy or LittleQuest,
+      please contact:
+    </p>
+    <p>
+      <strong>DND Tech Solution</strong><br>
+      Email: <a href="mailto:support@dndtechsolution.com">support@dndtechsolution.com</a><br>
+      <em>(Action before publishing: replace this placeholder email with your live developer support email address.)</em>
+    </p>
+
+    <footer>
+      &copy; 2026 DND Tech Solution. All rights reserved. &bull; LittleQuest: Kids Learn &amp; Play (<code>com.dndtechsolution.littlequest</code>)
+    </footer>
+  </main>
+</body>
+</html>
